@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТЫВА ОЮННАР — тувинские национальные игры</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-ornament" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="логотип.png" alt="Тыва оюннар" class="logo-img">
+      </a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="#games">Игры</a>
+        <a href="#about">О проекте</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="главная.jpg" alt="Тувинские национальные игры">
+      </div>
+      <div class="hero-frame" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">Республика Тыва · Культурное наследие</span>
+          <h1>Игры, <em>рождённые</em> степью</h1>
+          <p class="hero-lead">Традиционные тувинские игры и состязания: правила, инвентарь и живая история народных праздников, которым сотни лет.</p>
+          <div class="hero-actions">
+            <a href="#games" class="btn btn-primary">Смотреть каталог</a>
+            <a href="#about" class="btn btn-ghost">О проекте</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num" id="totalGames">0</span>
+              <span class="hero-stat-label">игр и состязаний</span>
+            </div>
+            <span class="hero-stat-divider"></span>
+            <div class="hero-stat">
+              <span class="hero-stat-num" id="totalCategories">0</span>
+              <span class="hero-stat-label">категорий</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Энциклопедия игр</span>
+            <h2>Тувинские<br>национальные игры</h2>
+          </div>
+          <p class="section-note">Выберите категорию или найдите игру по названию</p>
+        </div>
+
+        <div class="filters">
+          <div class="search-wrap">
+            <input type="text" id="search" placeholder="Поиск по названию..." aria-label="Поиск игры по названию">
+          </div>
+          <select id="typeFilter" aria-label="Фильтр по категориям">
+            <option value="all">Все категории</option>
+            <option value="bones">Игры с костями</option>
+            <option value="active">Подвижные игры</option>
+            <option value="speech">Развитие речи и моторики</option>
+            <option value="intellect">Интеллектуальные игры</option>
+            <option value="speed">Развитие быстроты</option>
+            <option value="throwing">Броски, ловля, метание</option>
+            <option value="strength">Единоборства и сила</option>
+            <option value="endurance">Развитие выносливости</option>
+          </select>
+        </div>
+
+        <p id="counter" class="counter"></p>
+        <div id="gameList" class="cards"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">О проекте</span>
+            <h2>Зачем этот сайт</h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Цель</h3>
+            <p>Собрать в одном месте правила и описание тувинских национальных игр, чтобы жители и гости республики могли узнать о традиционных состязаниях.</p>
+          </div>
+          <div class="about-card">
+            <h3>Источники</h3>
+            <p>Официальные правила по борьбе «Хуреш» (Министерство спорта Тувы), этнографические материалы и образовательные публикации.</p>
+          </div>
+          <div class="about-card">
+            <h3>Для кого</h3>
+            <p>Для школьников, студентов, педагогов, организаторов праздников (Шагаа, Наадым) и всех, кто интересуется культурой Тувы.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Обратная связь</span>
+            <h2>Напишите нам</h2>
+          </div>
+        </div>
+
+        <p class="contact-note">
+          Заполните форму — сообщение придёт на нашу почту. Или напишите напрямую:
+          <a href="mailto:valya.kuular08@mail.ru">valya.kuular08@mail.ru</a>
+        </p>
+
+                <form id="contactForm" class="contact-form" action="https://formspree.io" method="POST">
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="email" name="email" placeholder="Ваш email для ответа" required>
+          <textarea name="message" placeholder="Ваше сообщение (что хотите спросить или предложить)" required></textarea>
+          <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+        </form>
+
+        <p id="formMessage" class="form-message"></p>
+
+        <p class="contact-hint">
+          Нажимая «Отправить сообщение», вы отправляете письмо на нашу почту. Ответ придёт на указанный email.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-ornament" aria-hidden="true"></div>
+      <p>© 2026 Тыва оюннар · Тувинские национальные игры</p>
+      <p class="footer-sub">Культурное наследие Республики Тыва</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
